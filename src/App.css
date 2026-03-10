@@ -1,0 +1,6 @@
+/* App-specific styles if needed. Most styling is via index.css and styled inline/components */
+.app-container {
+  width: 100vw;
+  overflow-x: hidden;
+  position: relative;
+}
